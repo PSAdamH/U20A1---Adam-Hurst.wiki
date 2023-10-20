@@ -42,7 +42,7 @@ There are only two major procedures when it comes to drive management:
 
 ### Live system management 
 
-Managing users is one of the most important things to when managing a live system. This is because you want to be able to see who is using the system and if they are using it as it was suppose to be used for. Managing the access permissions of the users ensures that you will not have any leaks of sensitive information as well as not being having access to information that they would not need to have. This also helps locating the problem before or after it occurs allowing for problem solving or fault finding a lot easier.
+Managing users is one of the most important things to when managing a live system. This is because you want to be able to see who is using the system and if they are using it as it was suppose to be used for. Managing the access permissions of the users ensures that you will not have any leaks of sensitive information as well as not being having access to information that's they would not need to have. This also helps locating the problem before or after it occurs allowing for problem solving or fault finding a lot easier.
 
 The next important thing that is quite crucial in live system management is making sure that the antivirus and firewall are all up to date, this will decrease the probability of your data being stolen or infected. Regular scans are also a key part of making sure that your data is safe as it lowers the chance that there is hidden malicious software in your data. Drive mapping and imaging are useful tools for keeping your sensitive data from being lost or corrupted.
 
@@ -52,9 +52,11 @@ Having a backup plan in case of disasters is important so the problem can be add
 
 ### Impact on performance
 
-The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used.
+The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used. Meanwhile the firewall will have almost zero impact in the performance of the system. Device management is also a heavy on performance for the same reason as the antivirus, it is going to scan all the files and create a byte by byte copy to another machine moving it as it copies it.
 
-### 
+### Conclusion 
+
+In conclusion there are a lot of different tools and methods of doing things. All of the tools and features all make a massive difference on the machine, not using or installing some of theses tools will massive effect the protection of your data so making sure that all the of software is going to work as intended other wise it could mean you lose important data.
 
 [Next Page](https://github.com/PSAdamH/U20A1---Adam-Hurst/wiki/Tools)
 
