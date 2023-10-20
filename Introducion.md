@@ -48,11 +48,15 @@ The next important thing that is quite crucial in live system management is maki
 
 ### Disaster recovery
 
-Having a backup plan in case of disasters is important so the problem can be addressed and solved as quickly as possible, drive imaging will play a massive part here. It is going to make an exact copy of your drive and store it on another machine which will be stored in a different location to the machine it has copied. Another thing to stop your machine from having a system failure is to have constant maintenance. This will make sure that all the device drivers are up to date and installed correctly to decrease the risk of the system crashing and corrupting important data. 
+Having a backup plan in case of disasters is important so the problem can be addressed and solved as quickly as possible, drive imaging will play a massive part here. It is going to make an exact copy of your drive and store it on another machine which will be stored in a different location to the machine it has copied. 
+
+Another thing to stop your machine from having a system failure is to have constant maintenance. This will make sure that all the device drivers are up to date and installed correctly to decrease the risk of the system crashing and corrupting important data. 
 
 ### Impact on performance
 
-The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used. Meanwhile the firewall will have almost zero impact in the performance of the system. Device management is also a heavy on performance for the same reason as the antivirus, it is going to scan all the files and create a byte by byte copy to another machine moving it as it copies it.
+The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used. 
+
+Meanwhile the firewall will have almost zero impact in the performance of the system. Device management is also a heavy on performance for the same reason as the antivirus, it is going to scan all the files and create a byte by byte copy to another machine moving it as it copies it.
 
 ### Conclusion 
 
