@@ -46,7 +46,7 @@ Managing users is one of the most important things to when managing a live syste
 
 The next important thing that is quite crucial in live system management is making sure that the antivirus and firewall are all up to date, this will decrease the probability of your data being stolen or infected. Regular scans are also a key part of making sure that your data is safe as it lowers the chance that there is hidden malicious software in your data. Drive mapping and imaging are useful tools for keeping your sensitive data from being lost or corrupted.
 
-### System maintenance and disaster recovery
+### Disaster recovery
 
 Having a backup plan in case of disasters is important so the problem can be addressed and solved as quickly as possible, drive imaging will play a massive part here. It is going to make an exact copy of your drive and store it on another machine which will be stored in a different location to the machine it has copied. Another thing to stop your machine from having a system failure is to have constant maintenance. This will make sure that all the device drivers are up to date and installed correctly to decrease the risk of the system crashing and corrupting important data. 
 
@@ -54,7 +54,7 @@ Having a backup plan in case of disasters is important so the problem can be add
 
 The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used.
 
-###
+### 
 
 
 
