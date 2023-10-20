@@ -95,4 +95,8 @@ The key Features include:
 
 + File Transfer
 
+#### Network Monitoring System
+
+Network monitoring system include tools that will track aspects of a network and its operation such as traffic, uptime and bandwidth utilization. Theses tools will provide status updates as well as detecting what devices touch the network.
+
 [Previous Page](https://github.com/PSAdamH/U20A1---Adam-Hurst/wiki/Introducion)
