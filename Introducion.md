@@ -52,7 +52,9 @@ Having a backup plan in case of disasters is important so the problem can be add
 
 ### Impact on performance
 
-The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so your
+The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used.
+
+###
 
 
 
