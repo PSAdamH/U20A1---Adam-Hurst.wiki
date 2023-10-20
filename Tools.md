@@ -51,7 +51,7 @@ A firewall is a network security measure that will monitor and filter incoming a
 
 #### Why use a Firewall
 
-Stated by csoonline, up to three percent of internet traffic is malicious, this may not sound like a large percentage however there are millions of packets send every second across the world. One of researchers said "Somewhere between 1 and 3 percent of all traffic on he internet is meaningless packets, used in distributed denial of service attacks (DDOS) to knock Web sites offline". A firewall will help prevent these attacks from happening and keep your machine safe.
+Stated by csoonline, up to three percent of internet traffic is malicious, this may not sound like a large percentage however there are millions of packets sent every second across the world. One of researchers said "Somewhere between 1 and 3 percent of all traffic on the internet is meaningless packets used in distributed denial of service attacks (DDOS) to knock Web sites offline". A firewall will help prevent these attacks from happening and keep your machine safe.
 
 Source: https://www.csoonline.com/article/521508/data-protection-up-to-three-percent-of-internet-traffic-is-malicious-researcher-says.html#:~:text=Up%20to%20Three%20Percent%20of%20Internet%20Traffic%20is%20Malicious%2C%20Researcher%20Says,-News&text=Web%20sites%20offline-,Somewhere%20between%201%20percent%20and%203%20percent%20of%20all%20traffic,to%20knock%20Web%20sites%20offline.
 
