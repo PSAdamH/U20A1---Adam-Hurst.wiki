@@ -78,3 +78,5 @@ A mapped drive is a shortcut to a drive that is located on a different system. T
 #### Why use Drive Mapping
 
 Device mapping a good way to allow for a server to be connected to your system, you can map the server to the machine and be able to access the files on the server from your the machine your working on.
+
+[Previous Page](https://github.com/PSAdamH/U20A1---Adam-Hurst/wiki/Introducion)
