@@ -42,7 +42,7 @@ There are only two major procedures when it comes to drive management:
 
 ### Live system management 
 
-Managing users is one of the most important things to when managing a live system. This is because you want to be able to see who is using the system and if they are using it as it was intended. Managing the access permissions of the users ensures that you will not have any leaks of sensitive information as well as not being having access to information that they would not need to have. This also helps locating the problem before or after it occurs allowing for problem solving or fault finding a lot easier.
+Managing users is one of the most important things to when managing a live system. This is because you want to be able to see who is using the system and if they are using it as it was suppose to be used for. Managing the access permissions of the users ensures that you will not have any leaks of sensitive information as well as not being having access to information that they would not need to have. This also helps locating the problem before or after it occurs allowing for problem solving or fault finding a lot easier.
 
 The next important thing that is quite crucial in live system management is making sure that the antivirus and firewall are all up to date, this will decrease the probability of your data being stolen or infected. Regular scans are also a key part of making sure that your data is safe as it lowers the chance that there is hidden malicious software in your data. Drive mapping and imaging are useful tools for keeping your sensitive data from being lost or corrupted.
 
