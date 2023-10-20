@@ -29,11 +29,11 @@ There is only typically one person with Discretionary Access Control, this is th
 
 An antivirus software will detect then prevent malicious software and viruses from getting on or being on your machine. It is your responsibility to make sure that your chosen software is updated and configured properly, a way to ensure this happens is by setting the software to auto receive updates. 
 
-Another major thing to make sure is that the software is set to automatically scan all new files, theses will include the internet, external hard drive, SD cards and other types of removable media. 
+Another major thing to make sure is that the software is set to automatically scan all new files, this will include the internet, external hard drive, SD cards and other types of removable media. 
 
 #### Why use an Antivirus
 
-Using an antivirus software is a crucial way to protect your computer from malicious software and viruses, Malware can cause serious damage to a user and their computer, including data loss, identity theft, and stealing of important information and details.
+Using an antivirus software is a crucial way to protect your computer from malicious software and viruses, malware can cause serious damage to a user and their computer, including data loss, identity theft, and stealing of important information and details.
 
 According to a report by AV-TEST, a independent organization that works with and produces antivirus software. Every day AV-Test registers over 450,000 new malware programs and potentially unwanted applications.
 
