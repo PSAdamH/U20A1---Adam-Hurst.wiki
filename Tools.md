@@ -79,4 +79,20 @@ A mapped drive is a shortcut to a drive that is located on a different system. T
 
 Device mapping a good way to allow for a server to be connected to your system, you can map the server to the machine and be able to access the files on the server from your the machine your working on.
 
+### Software Tools
+
+#### Virtual Network Computing
+
+VNC is the abbreviation for Virtual Network Computing, it is a cross-platform screen sharing software that is initially created to allow for remotely controlling another computer, allowing them to use the computer from a secondary device. 
+
+The key Features include:
+
++ Intuitive remote control
+
++ Cross platform support 
+
++ Attended and Unattended   
+
++ File Transfer
+
 [Previous Page](https://github.com/PSAdamH/U20A1---Adam-Hurst/wiki/Introducion)
