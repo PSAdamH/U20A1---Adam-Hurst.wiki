@@ -76,4 +76,6 @@ Drive imaging is a good fail safe in case your antivirus and firewall fail to pr
 
 A mapped drive is a shortcut to a drive that is located on a different system. The shortcut will look like it is a local hard drive with its own letter assigned to it and will open like its a local drive, but all the files in the mapped drive are actually stored on another computer.
 
-### Evaluation
+#### Why use Drive Mapping
+
+Device mapping a good way to allow for a server, you can map the server to the machine and be able to access the files on the server from your the machine your working on.
