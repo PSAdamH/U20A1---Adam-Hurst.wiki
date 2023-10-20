@@ -16,7 +16,7 @@ When managing an live system there activities that are needed to be done day-to-
 
 + Setting up back up and restore procedures.
 
-## Security Procedures
+### Security Procedures
 
 When it comes to security there are multiple procedures to do. Theses are the major ones to do and it is the tools that are discussed:
 
@@ -30,7 +30,7 @@ When it comes to security there are multiple procedures to do. Theses are the ma
 
 + Licenses management
 
-## Device management
+### Device management
 
 There are only two major procedures when it comes to drive management:
 
@@ -38,6 +38,7 @@ There are only two major procedures when it comes to drive management:
 
 + Drive mapping
 
+## Evaluation 
 
 
 
