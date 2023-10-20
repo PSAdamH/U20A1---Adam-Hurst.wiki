@@ -65,7 +65,7 @@ Software licensing is the process of determining and tracking the usage of softw
 
 ### Drive Imaging
 
-Disk imaging is the process of making an exact archive of a hard disk drive and producing an compressed file of the drive and storing it on another drive. This is done by copying the contents of the drive sector by sector and storing it in a file that is typically saved as an ISO file.
+Disk imaging is the process of making an exact archive of a hard disk drive and producing a compressed file of the drive and storing it on another drive. This is done by copying the contents of the drive sector by sector and storing it in a file that is typically saved as an ISO file.
 
 #### Why use Drive Imaging
 
