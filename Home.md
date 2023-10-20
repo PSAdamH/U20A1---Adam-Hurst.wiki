@@ -5,7 +5,7 @@
 
 ### Access Controls
 
-Access controls is an security feature that will control who can access and who cannot access reasources based on the user information and status in the system. The three major types of access control are:
+Access controls is an security feature that will control who can access and who cannot access resources based on the user information and status in the system. The three major types of access control are:
 
 + Mandatory Access Control
 
@@ -17,19 +17,19 @@ Access controls is an security feature that will control who can access and who 
 
 #### Mandatory Access Control (MAC)
 
-MAC is a security feature that restrics reasources based on the sensitivity of the reasource and the permissions the user has. You define the sensitivity of the reasource by the means of a security label.
+MAC is a security feature that restricts resources based on the sensitivity of the resource and the permissions the user has. You define the sensitivity of the resource by the means of a security label.
 
 #### Role-Based Access Control (RBAC)
 
-Role-Based access control is a security feature that will restrict access to reasources based on the users role in the organisation. This is done by assigning roles to users and then assigning permissions to the roles.
+Role-Based access control is a security feature that will restrict access to resources based on the users role in the organisation. This is done by assigning roles to users and then assigning permissions to the roles.
 
 #### Discretionary Access Control (DAC)
 
-There is only typically one person with Discretionary Access Control, this is the owner or creator of the reasource who will have control over it.
+There is only typically one person with Discretionary Access Control, this is the owner or creator of the resource who will have control over it.
 
 ### Antivirus
 
-An antivirus software will dectect then prevent malicious software and viruses from getting on or being on your machine. It is your resonsibility to make sure that your chosen software is updated and configured properly, a way to ensure this happens is by setting the software to auto recieve updates. 
+An antivirus software will detect then prevent malicious software and viruses from getting on or being on your machine. It is your responsibility to make sure that your chosen software is updated and configured properly, a way to ensure this happens is by setting the software to auto receive updates. 
 
 Another major thing to make sure is that the software is set to automatically scan all new files, theses will include the internet, external hard drive, SD cards and other types of removable media. 
 
@@ -37,7 +37,7 @@ Another major thing to make sure is that the software is set to automatically sc
 
 Using an antivirus software is a crucial way to protect your computer from malicious software and viruses, Malware can cause serious damage to a user and their computer, including data loss, identity theft, and stealing of important information and details.
 
-According to a report by AV-TEST, a independant orgaization that works with and produces antivirus software. Every day AV-Test registers over 450,000 new malware programs and potentially unwanted applications.
+According to a report by AV-TEST, a independent organization that works with and produces antivirus software. Every day AV-Test registers over 450,000 new malware programs and potentially unwanted applications.
 
 Source: https://www.av-test.org/en/statistics/malware/
 
@@ -45,7 +45,7 @@ Source: https://www.av-test.org/en/statistics/malware/
 
 A firewall is a network security measure that will monitor and filter incoming and the packets that are outgoing from your machine. This is done by the firewall checking the packets against the organisations security policies.
 
-+ Most organistations will block all access by default.
++ Most organisations will block all access by default.
 
 + Keeping the firewall up-to-date is a must.
 
@@ -53,7 +53,7 @@ A firewall is a network security measure that will monitor and filter incoming a
 
 #### Why use a Firewall
 
-Stated by csoonline, up to three percent of internet traffic is malicous, this may not sound like a large percentage however there are millions of packets send every second accross the world. One of researchers said "Somewhere between 1 and 3 percent of all traffic on he internet is meaningless packets, used in distributed denial of service attacks (DDOS) to knock Web sites offline". A firewall will help prevent these attacks from happening and keep your machine safe.
+Stated by csoonline, up to three percent of internet traffic is malicious, this may not sound like a large percentage however there are millions of packets send every second across the world. One of researchers said "Somewhere between 1 and 3 percent of all traffic on he internet is meaningless packets, used in distributed denial of service attacks (DDOS) to knock Web sites offline". A firewall will help prevent these attacks from happening and keep your machine safe.
 
 Source: https://www.csoonline.com/article/521508/data-protection-up-to-three-percent-of-internet-traffic-is-malicious-researcher-says.html#:~:text=Up%20to%20Three%20Percent%20of%20Internet%20Traffic%20is%20Malicious%2C%20Researcher%20Says,-News&text=Web%20sites%20offline-,Somewhere%20between%201%20percent%20and%203%20percent%20of%20all%20traffic,to%20knock%20Web%20sites%20offline.
 
@@ -68,6 +68,10 @@ Software licensing is the process of determining and tracking the usage of softw
 ### Drive Imaging
 
 Disk imaging is the process of making an exact archive of a hard disk drive and producing an compressed file of the drive and storing it on another drive. This is done by copying the contents of the drive sector by sector and storing it in a file that is typically saved as an ISO file.
+
+#### Why use Drive Imaging
+
+Drive imaging is a good fail safe in case your antivirus and firewall fail to protect your machine, making a exact copy of the hard drive is useful as you can format and reset the hard drive before it was infected with the malicious software as it is saved on a different machine.
 
 ### Drive Mapping
 
