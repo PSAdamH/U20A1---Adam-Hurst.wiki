@@ -95,6 +95,10 @@ The key Features include:
 
 + File Transfer
 
+##### Why use VNC 
+
+It allows for easy access of information on multiple different machines, this makes working from home or working on the go.
+
 #### Network Monitoring System
 
 Network monitoring system include tools that will track aspects of a network and its operation such as traffic, uptime and bandwidth utilization. Theses tools will provide status updates as well as detecting what devices touch the network. Theses updates can be alerted by email or text message. 
