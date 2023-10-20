@@ -2,7 +2,7 @@ The side bar on the right will lead you to the tools and the important informati
 
 ## Activities involved in IT system management and support
 
-When managing an live system there activities that are needed to be done day-to-day, some of theses include:
+When managing a live system there activities that are needed to be done day-to-day, some of theses include:
 
 + Configure systems to support users and secure the system
 
