@@ -3,7 +3,7 @@ Theses are all the tools used when managing a live system and the justification 
 
 ### Access Controls
 
-Access controls is an security feature that will control who can access and who cannot access resources based on the user information and status in the system. The three major types of access control are:
+Access controls are a security feature that will control who can access and who cannot access resources based on the user information and status in the system. The three major types of access control are:
 
 + Mandatory Access Control
 
