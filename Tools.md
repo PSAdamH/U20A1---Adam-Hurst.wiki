@@ -35,7 +35,7 @@ Another major thing to make sure is that the software is set to automatically sc
 
 Using an antivirus software is a crucial way to protect your computer from malicious software and viruses. Malware can cause serious damage to a user and their computer, including data loss, identity theft, and stealing of important information and details.
 
-According to a report by AV-TEST, a independent organization that works with and produces antivirus software. Every day AV-Test registers over 450,000 new malware programs and potentially unwanted applications.
+According to a report by AV-TEST, an independent organization that works with and produces antivirus software. Every day AV-Test registers over 450,000 new malware programs and potentially unwanted applications.
 
 Source: https://www.av-test.org/en/statistics/malware/
 
