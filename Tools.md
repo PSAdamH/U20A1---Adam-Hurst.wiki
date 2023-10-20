@@ -41,7 +41,7 @@ Source: https://www.av-test.org/en/statistics/malware/
 
 ### Firewall 
 
-A firewall is a network security measure that will monitor and filter incoming and the packets that are outgoing from your machine. This is done by the firewall checking the packets against the organisations security policies.
+A firewall is a network security measure that will monitor and filter incoming and outgoing from your machine. This is done by the firewall checking the packets against the organisations security policies.
 
 + Most organisations will block all access by default.
 
