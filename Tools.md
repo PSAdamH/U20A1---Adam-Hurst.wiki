@@ -33,7 +33,7 @@ Another major thing to make sure is that the software is set to automatically sc
 
 #### Why use an Antivirus
 
-Using an antivirus software is a crucial way to protect your computer from malicious software and viruses, malware can cause serious damage to a user and their computer, including data loss, identity theft, and stealing of important information and details.
+Using an antivirus software is a crucial way to protect your computer from malicious software and viruses. Malware can cause serious damage to a user and their computer, including data loss, identity theft, and stealing of important information and details.
 
 According to a report by AV-TEST, a independent organization that works with and produces antivirus software. Every day AV-Test registers over 450,000 new malware programs and potentially unwanted applications.
 
