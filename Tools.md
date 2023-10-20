@@ -1,6 +1,5 @@
-## Tools
 
-Theses are all the tools and the justification on why they will help with security. 
+Theses are all the tools used when managing a live system and the justification on why they will help with security. 
 
 ### Access Controls
 
