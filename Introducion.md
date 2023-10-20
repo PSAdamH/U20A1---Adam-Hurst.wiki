@@ -42,7 +42,7 @@ There are only two major procedures when it comes to drive management:
 
 ### Live system management 
 
-Managing users is one of the most important things to when managing a live system. This is because you want to be able to see who is using the system and if they are using it as it was intended. Managing the access permissions of the users ensures that you will not have any leaks of sensitive information as well as not being having access to information that would 
+Managing users is one of the most important things to when managing a live system. This is because you want to be able to see who is using the system and if they are using it as it was intended. Managing the access permissions of the users ensures that you will not have any leaks of sensitive information as well as not being having access to information that they would not need to have.
 
 
 
