@@ -62,6 +62,14 @@ Meanwhile the firewall will have almost zero impact in the performance of the sy
 
 In conclusion there are a lot of different tools and methods of doing things. All of the tools and features all make a massive difference on the machine, not using or installing some of theses tools will massive effect the protection of your data so making sure that all the of software is going to work as intended other wise it could mean you lose important data.
 
+## M.1 Justifying The use of IT system management and support activities and tools
+
+The tools and activity talk about in this wiki will allow for the organisation to optimise their IT system as well as increasing the security. Oranisations can reduce cost of repairs and new system by lowing the amount of security breaches, this will also increase productivity and decrease downtime. 
+
+Activities and tools are crucial without them the organisation could run into some really annoying problems such as disorganization slowing down work productivity and increase the work load as it will be harder to find important or sensitive data. This could also lead to a worse customer experience as you could lose track of support requests as well as losing information on previous solutions to the problem stopping them from being able to fix their issue as quickly and efficiently as possible. Using tools that allow for communication is another really important thing to deploy as breakdowns in communication slow down the process of fixing issues in the system and in management.
+
+
+
 [Next Page](https://github.com/PSAdamH/U20A1---Adam-Hurst/wiki/Tools)
 
 
