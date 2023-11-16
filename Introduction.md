@@ -64,11 +64,11 @@ In conclusion there are a lot of different tools and methods of doing things. Al
 
 ## M.1 Justifying The use of IT system management and support activities and tools
 
-The tools and activity talk about in this wiki will allow for the organisation to optimise their IT system as well as increasing the security. Oranisations can reduce cost of repairs and new system by lowing the amount of security breaches, this will also increase productivity and decrease downtime. 
+The tools and activity talk about in this wiki will allow for the organisation to optimise their IT system as well as increasing the security. Oranisations can reduce cost of repairs and new system by lowing the amount of security breaches, this will also increase productivity and decrease downtime. Without the correct and effective security tools installed you could have a data breach and lose or corrupt some important data a swell as  the data could possibly be leaked to the public. 
 
-Activities and tools are crucial without them the organisation could run into some really annoying problems such as disorganization slowing down work productivity and increase the work load as it will be harder to find important or sensitive data. This could also lead to a worse customer experience as you could lose track of support requests as well as losing information on previous solutions to the problem stopping them from being able to fix their issue as quickly and efficiently as possible. Using tools that allow for communication is another really important thing to deploy as breakdowns in communication slow down the process of fixing issues in the system and in management.
+Activities and tools are crucial without them the organisation could run into some really annoying problems such as disorganization slowing down work productivity and increase the work load as it will be harder to find important or sensitive data. This could also lead to a worse customer experience as you could lose track of support requests as well as losing information on previous solutions to the problem stopping them from being able to fix their issue as quickly and efficiently as possible. Using tools that allow for communication is another really important thing to deploy as breakdowns in communication can slow down the process of fixing issues in the system and in management.
 
-
+ 
 
 [Next Page](https://github.com/PSAdamH/U20A1---Adam-Hurst/wiki/Tools)
 
