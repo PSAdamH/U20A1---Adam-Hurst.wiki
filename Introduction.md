@@ -38,6 +38,14 @@ There are only two major procedures when it comes to drive management:
 
 + Drive mapping
 
+## M.1 Justifying The use of IT system management and support activities and tools
+
+The tools and activity talk about in this wiki will allow for the organisation to optimise their IT system as well as increasing the security. Oranisations can reduce cost of repairs and new system by lowing the amount of security breaches, this will also increase productivity and decrease downtime. Without the correct and effective security tools installed you could have a data breach and lose or corrupt some important data a swell as  the data could possibly be leaked to the public. 
+
+Activities and tools are crucial without them the organisation could run into some really annoying problems such as disorganization slowing down work productivity and increase the work load as it will be harder to find important or sensitive data. This could also lead to a worse customer experience as you could lose track of support requests as well as losing information on previous solutions to the problem stopping them from being able to fix their issue as quickly and efficiently as possible. Using tools that allow for communication is another really important thing to deploy as breakdowns in communication can slow down the process of fixing issues in the system and in management. A good way to keep organised is using systems that allow for live chat intergration as well as the use of ticketing tools. This will lead to effcient problem solving and allowing for a larger effort in collaboration.
+
+For a further justication of the uses of the tools please look at the tools section of the wiki to see some statistics and advantages of using the tools.
+
 ## D.1 Evaluation 
 
 ### Live system management 
@@ -56,17 +64,7 @@ Another thing to stop your machine from having a system failure is to have const
 
 The impact on the performance will factor on multiple different things such the systems hardware specification as well as the use of the tools and which tools are being used.
 
-The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used. Meanwhile the firewall will have almost zero impact in the performance of the system. Device management is also a heavy on performance for the same reason as the antivirus, it is going to scan all the files and create a byte by byte copy to another machine moving it as it copies it.
-
-
-
-## M.1 Justifying The use of IT system management and support activities and tools
-
-The tools and activity talk about in this wiki will allow for the organisation to optimise their IT system as well as increasing the security. Oranisations can reduce cost of repairs and new system by lowing the amount of security breaches, this will also increase productivity and decrease downtime. Without the correct and effective security tools installed you could have a data breach and lose or corrupt some important data a swell as  the data could possibly be leaked to the public. 
-
-Activities and tools are crucial without them the organisation could run into some really annoying problems such as disorganization slowing down work productivity and increase the work load as it will be harder to find important or sensitive data. This could also lead to a worse customer experience as you could lose track of support requests as well as losing information on previous solutions to the problem stopping them from being able to fix their issue as quickly and efficiently as possible. Using tools that allow for communication is another really important thing to deploy as breakdowns in communication can slow down the process of fixing issues in the system and in management. A good way to keep organised is using systems that allow for live chat intergration as well as the use of ticketing tools. This will lead to effcient problem solving and allowing for a larger effort in collaboration.
-
-For a further justication of the uses of the tools please look at the tools section of the wiki to see some statistics and advantages of using the tools. 
+The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used. Meanwhile the firewall will have almost zero impact in the performance of the system. Drive imageing is also a heavy on performance for the same reason as the antivirus, it is going to scan all the files and create a byte by byte copy to another machine moving it as it copies it.
 
 ### Conclusion 
 
