@@ -66,6 +66,10 @@ The impact on the performance will factor on multiple different things such the 
 
 The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used. Meanwhile the firewall will have almost zero impact in the performance of the system. Drive imaging is also a heavy on performance for the same reason as the antivirus, it is going to scan all the files and create a byte by byte copy to another machine moving it as it copies it.
 
+### Impact on Security 
+
+There are some important system management and activities to make sure are done correctly to keep the organisation safe from security breaches. Access control is a really good way to lowering the risk of unauthorized access, making sure that windows and all of your driver for the security applications are all up to date will also lower the risk of there being an exploit in the security keeping your system safe as well as important data. 
+
 ### Conclusion 
 
 In conclusion there are a lot of different tools and methods of doing things. All of the tools and features all make a massive difference on the machine, not using or installing some of theses tools will massive effect the protection of your data so making sure that all the of software is going to work as intended other wise it could mean you lose important data.
