@@ -40,11 +40,11 @@ There are only two major procedures when it comes to drive management:
 
 ## M.1 Justifying The use of IT system management and support activities and tools
 
-The tools and activity talk about in this wiki will allow for the organisation to optimise their IT system as well as increasing the security. Oranisations can reduce cost of repairs and new system by lowing the amount of security breaches, this will also increase productivity and decrease downtime. Without the correct and effective security tools installed you could have a data breach and lose or corrupt some important data a swell as  the data could possibly be leaked to the public. 
+The tools and activity talk about in this wiki will allow for the organization to optimise their IT system as well as increasing the security. Organizations can reduce cost of repairs and new system by lowing the amount of security breaches, this will also increase productivity and decrease downtime. Without the correct and effective security tools installed you could have a data breach and lose or corrupt some important data a swell as  the data could possibly be leaked to the public. 
 
-Activities and tools are crucial without them the organisation could run into some really annoying problems such as disorganization slowing down work productivity and increase the work load as it will be harder to find important or sensitive data. This could also lead to a worse customer experience as you could lose track of support requests as well as losing information on previous solutions to the problem stopping them from being able to fix their issue as quickly and efficiently as possible. Using tools that allow for communication is another really important thing to deploy as breakdowns in communication can slow down the process of fixing issues in the system and in management. A good way to keep organised is using systems that allow for live chat intergration as well as the use of ticketing tools. This will lead to effcient problem solving and allowing for a larger effort in collaboration.
+Activities and tools are crucial without them the organization could run into some really annoying problems such as disorganization slowing down work productivity and increase the work load as it will be harder to find important or sensitive data. This could also lead to a worse customer experience as you could lose track of support requests as well as losing information on previous solutions to the problem stopping them from being able to fix their issue as quickly and efficiently as possible. Using tools that allow for communication is another really important thing to deploy as breakdowns in communication can slow down the process of fixing issues in the system and in management. A good way to keep organized is using systems that allow for live chat integration as well as the use of ticketing tools. This will lead to efficient problem solving and allowing for a larger effort in collaboration.
 
-For a further justication of the uses of the tools please look at the tools section of the wiki to see some statistics and advantages of using the tools.
+For a further justfication of the uses of the tools please look at the tools section of the wiki to see some statistics and advantages of using the tools.
 
 ## D.1 Evaluation 
 
@@ -68,9 +68,11 @@ The antivirus will keep your system safe however it will also effect the perform
 
 ### Impact on Security 
 
-There are some important system management and activities to make sure are done correctly to keep the organisation safe from security breaches. Access control is a really good way to lowering the risk of unauthorized access, making sure that windows and all of your driver for the security applications are all up to date will also lower the risk of there being an exploit in the security keeping your system safe as well as important data. 
+There are some important system management and activities to make sure are done correctly to keep the organization safe from security breaches. Access control is a really good way to lowering the risk of unauthorized access, making sure that windows and all of your driver for the security applications are all up to date will also lower the risk of there being an exploit in the security keeping your system safe as well as important data. However having when introducing new tools must be managed properly otherwise there could be cracks in your security which means you would need to train staff, obtain licensing and train staff do to regular maintenance.  
 
-###
+### Impact on Usability 
+ 
+IT system management can have a positive impact on usability as they stop users suffering from problems that things like malware and other malicious applications will cause, which means that it will help productivity as the system will be in a safe and good condition for use. However when updating security software and using certain applications it will ask for a system restart stopping work flow, this is where setting a specific time for it to run scans and update will allow for this problem to be overcome as it can be done in downtown such as lunch and breaks. 
 
 ### Conclusion 
 
