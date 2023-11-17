@@ -72,7 +72,7 @@ There are some important system management and activities to make sure are done 
 
 ### Impact on Usability 
  
-IT system management can have a positive impact on usability as they stop users suffering from problems that things like malware and other malicious applications will cause, which means that it will help productivity as the system will be in a safe and good condition for use. However when updating security software and using certain applications it will ask for a system restart stopping work flow, this is where setting a specific time for it to run scans and update will allow for this problem to be overcome as it can be done in downtown such as lunch and breaks. 
+IT system management can have a positive impact on usability as they stop users suffering from problems that things like malware and other malicious applications will cause, which means that it will help productivity as the system will be in a safe and good condition for use. However when updating security software and using certain applications it will ask for a system restart stopping work flow, this is where setting a specific time for it to run scans and update will allow for this problem to be overcome as it can be done in downtown such as lunch and breaks or even after work hours to ensure it is done ready to be used. 
 
 ### Conclusion 
 
