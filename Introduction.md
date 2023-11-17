@@ -54,11 +54,11 @@ Another thing to stop your machine from having a system failure is to have const
 
 ### Impact on performance
 
-The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used. 
+The impact on the performance will factor on multiple different things such the systems hardware specification as well as the use of the tools and which tools are being used.
 
-Meanwhile the firewall will have almost zero impact in the performance of the system. Device management is also a heavy on performance for the same reason as the antivirus, it is going to scan all the files and create a byte by byte copy to another machine moving it as it copies it.
+The antivirus will keep your system safe however it will also effect the performance of your entire machine. It will have to scan all of the files on your machine so any application will run slowly as its having all its files scanned as well as trying to be used. Meanwhile the firewall will have almost zero impact in the performance of the system. Device management is also a heavy on performance for the same reason as the antivirus, it is going to scan all the files and create a byte by byte copy to another machine moving it as it copies it.
 
-### 
+
 
 ## M.1 Justifying The use of IT system management and support activities and tools
 
